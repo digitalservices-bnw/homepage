@@ -1,1 +1,471 @@
-<h1 style="align:center">404</h1>
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>B&amp;W Digital Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f8f8f8;
+      --text: #0a0a0a;
+      --muted: #555555;
+      --border: #e2e2e2;
+      --accent: #000000;
+      --accent-text: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 68px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-mark {
+      width: 30px;
+      height: 30px;
+      background: var(--accent);
+      color: var(--accent-text);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.78rem;
+      font-weight: 700;
+      border-radius: 6px;
+      letter-spacing: 0.02em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 96px 0 84px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 6px 12px;
+      border: 1px solid var(--text);
+      border-radius: 999px;
+      margin-bottom: 24px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 5vw, 3.6rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.12;
+      max-width: 760px;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      color: var(--muted);
+      max-width: 600px;
+      margin-bottom: 36px;
+    }
+
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 13px 24px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      border-radius: 8px;
+      transition: all 0.18s ease;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--accent-text);
+      border: 1px solid var(--accent);
+    }
+
+    .btn-primary:hover {
+      background: #262626;
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--text);
+    }
+
+    /* Sections */
+    section {
+      padding: 80px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      margin-bottom: 48px;
+    }
+
+    .section-label {
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    .section-title {
+      font-size: 1.85rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    /* Services Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .card:hover {
+      border-color: var(--text);
+      transform: translateY(-2px);
+    }
+
+    .card-num {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    .card h3 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    /* Featured Product Spotlight */
+    .spotlight {
+      background: var(--accent);
+      color: var(--accent-text);
+      border-radius: 16px;
+      padding: 48px;
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .spotlight .section-label {
+      color: #a3a3a3;
+    }
+
+    .spotlight h2 {
+      font-size: 1.9rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 14px;
+    }
+
+    .spotlight p {
+      color: #d4d4d4;
+      font-size: 0.98rem;
+      margin-bottom: 24px;
+    }
+
+    .feature-list {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+      font-size: 0.92rem;
+      color: #e5e5e5;
+    }
+
+    .feature-list li {
+      padding-left: 20px;
+      position: relative;
+    }
+
+    .feature-list li::before {
+      content: "—";
+      position: absolute;
+      left: 0;
+      color: #888888;
+    }
+
+    /* Contact */
+    .contact-box {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      max-width: 560px;
+    }
+
+    .contact-box p {
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    .contact-meta {
+      display: grid;
+      gap: 12px;
+      padding-top: 8px;
+    }
+
+    .meta-item {
+      display: flex;
+      justify-content: space-between;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.92rem;
+    }
+
+    .meta-item span:first-child {
+      color: var(--muted);
+    }
+
+    .meta-item span:last-child {
+      font-weight: 500;
+    }
+
+    /* Footer */
+    footer {
+      padding: 36px 0;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+      }
+      .spotlight {
+        grid-template-columns: 1fr;
+        padding: 32px 24px;
+      }
+      .hero {
+        padding: 64px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <a href="#" class="brand">
+        <span class="brand-mark">B&amp;W</span>
+        <span>B&amp;W Digital Services</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#product">B&amp;W POS</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <span class="badge">Software &amp; Digital Solutions</span>
+        <h1>Simple, reliable digital tools built for everyday business.</h1>
+        <p>
+          B&amp;W Digital Services develops practical point-of-sale applications, clean web interfaces, and structured inventory workflows with zero unnecessary clutter.
+        </p>
+        <div class="btn-group">
+          <a href="#product" class="btn btn-primary">Explore B&amp;W POS</a>
+          <a href="#contact" class="btn btn-outline">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-label">What We Do</div>
+          <h2 class="section-title">Core Services</h2>
+        </div>
+
+        <div class="grid">
+          <div class="card">
+            <div class="card-num">01</div>
+            <h3>Mobile POS Solutions</h3>
+            <p>Offline-first Android point-of-sale software engineered for fast checkout, thermal receipt printing, and dependable daily tracking.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-num">02</div>
+            <h3>Inventory Data Setup</h3>
+            <p>Structured spreadsheet formatting and bulk product catalog preparation so businesses can launch their stock lists without manual hassle.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-num">03</div>
+            <h3>UI &amp; Web Design</h3>
+            <p>Minimalist, high-contrast static websites, custom branding assets, and responsive digital invitations tailored to your exact look.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Spotlight -->
+    <section id="product">
+      <div class="container">
+        <div class="spotlight">
+          <div>
+            <div class="section-label">Flagship Application</div>
+            <h2>B&amp;W POS</h2>
+            <p>
+              Built for retail shops and small businesses that need speed and clarity. Works smoothly offline with instant Bluetooth receipt printing and organized stock ledgers.
+            </p>
+            <a href="#contact" class="btn" style="background:#ffffff; color:#000000;">Request Access</a>
+          </div>
+
+          <ul class="feature-list">
+            <li>Offline-first sales &amp; inventory management</li>
+            <li>58mm &amp; 80mm Bluetooth thermal printer support</li>
+            <li>Barcode scanning &amp; stock movement history</li>
+            <li>Clean monochrome interface for distraction-free use</li>
+            <li>Cloud backup &amp; admin subscription management</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" style="border-bottom: none;">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-label">Connect</div>
+          <h2 class="section-title">Contact Us</h2>
+        </div>
+
+        <div class="contact-box">
+          <p>Interested in B&amp;W POS subscriptions, inventory import packages, or custom web pages? Reach out directly.</p>
+          <div class="contact-meta">
+            <div class="meta-item">
+              <span>Brand</span>
+              <span>B&amp;W Digital Services</span>
+            </div>
+            <div class="meta-item">
+              <span>Location</span>
+              <span>Pathein, Ayeyarwady Region, Myanmar</span>
+            </div>
+            <div class="meta-item">
+              <span>GitHub</span>
+              <span>github.com/digitalservices-bnw</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>&copy; <span id="year"></span> B&amp;W Digital Services. All rights reserved.</span>
+      <span>Minimalist Digital Craft</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
