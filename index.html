@@ -33,6 +33,10 @@
       color: var(--text);
       line-height: 1.65;
       -webkit-font-smoothing: antialiased;
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
     }
 
     a {
@@ -548,6 +552,22 @@
 
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
+
+    document.addEventListener('contextmenu', function (e) {
+      e.preventDefault();
+    });
+    
+    document.addEventListener('keydown', function (e) {
+      if (
+        e.key === 'F12' ||
+        (e.ctrlKey && e.shiftKey && ['I', 'J', 'C', 'i', 'j', 'c'].includes(e.key)) ||
+        (e.ctrlKey && ['U', 'S', 'u', 's'].includes(e.key)) ||
+        (e.metaKey && e.altKey && ['I', 'J', 'C', 'i', 'j', 'c'].includes(e.key)) ||
+        (e.metaKey && ['U', 'S', 'u', 's'].includes(e.key))
+      ) {
+        e.preventDefault();
+      }
+    });
   </script>
 </body>
 </html>
