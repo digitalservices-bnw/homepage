@@ -272,18 +272,25 @@
       display: flex;
       flex-direction: column;
       gap: 20px;
-      max-width: 560px;
+      width: 100%;
     }
 
     .contact-box p {
       color: var(--muted);
       font-size: 0.98rem;
+      max-width: 100%;
+    }
+
+    .contact-center {
+      width: 100%;
+      max-width: 560px;
+      margin: 8px auto 0;
     }
 
     .contact-meta {
       display: grid;
       gap: 12px;
-      padding-top: 8px;
+      width: 100%;
     }
 
     .meta-item {
@@ -306,12 +313,13 @@
     /* Social Icon Row (5 icons) */
     .social-row {
       display: flex;
-      justify-content: space-between;
+      justify-content: center;
       align-items: center;
-      gap: 12px;
-      max-width: 400px;
+      gap: 22px;
+      max-width: 420px;
       width: 100%;
       margin: 28px auto 0;
+      flex-wrap: wrap;
     }
 
     .social-link {
@@ -362,6 +370,10 @@
       }
       .hero {
         padding: 64px 0;
+      }
+      .social-row {
+        gap: 12px;
+        max-width: 400px;
       }
     }
   </style>
@@ -453,7 +465,7 @@
               Online shop နှင့် လက်လီ၊လက်ကား အရောင်းဆိုင်များအတွက် အရွေးချယ်သင့်ဆုံးသော mobile POS software ကို ဈေးနှုန်းသက်သာစွာဖြင့် အသုံးပြုလို့ရနေပါပြီ။
               Free trial 14 ရက်ဖြင့် စိတ်ကြိုက်စမ်းသပ်အသုံးပြုနိုင်ပါသည်။
             </p>
-            <a href="#contact" class="btn" style="background:#ffffff; color:#000000;">Get free trial 14 days</a>
+            <a href="#contact" class="btn" style="background:#ffffff; color:#000000;">Request Access</a>
           </div>
 
           <ul class="feature-list">
@@ -477,47 +489,50 @@
 
         <div class="contact-box">
           <p>Interested in B&amp;W POS subscriptions, inventory import packages, or custom web pages? Reach out directly.</p>
-          <div class="contact-meta">
-            <div class="meta-item">
-              <span>Brand</span>
-              <span>B&amp;W Digital Services</span>
+
+          <div class="contact-center">
+            <div class="contact-meta">
+              <div class="meta-item">
+                <span>Brand</span>
+                <span>B&amp;W Digital Services</span>
+              </div>
+              <div class="meta-item">
+                <span>Location</span>
+                <span>Pathein, Ayeyarwady</span>
+              </div>
+              <div class="meta-item">
+                <span>Phone</span>
+                <span><a href="tel:09955977375">09-955977375</a></span>
+              </div>
             </div>
-            <div class="meta-item">
-              <span>Location</span>
-              <span>Pathein, Ayeyarwady</span>
+
+            <!-- 5 Social & Contact Icons -->
+            <div class="social-row">
+              <!-- 1. Phone -->
+              <a href="tel:09955977375" aria-label="Phone" class="social-link">
+                <img src="images/phlogo.png" alt="Phone" />
+              </a>
+
+              <!-- 2. Facebook (href နေရာတွင် Facebook Page link အစားထိုးထည့်ပါ) -->
+              <a href="https://www.facebook.com/bnwdigitalservices" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="social-link">
+                <img src="images/fblogo.png" alt="Facebook" />
+              </a>
+
+              <!-- 3. TikTok (href နေရာတွင် TikTok profile link အစားထိုးထည့်ပါ) -->
+              <a href="https://www.tiktok.com/@bnwdigitalservices" target="_blank" rel="noopener noreferrer" aria-label="TikTok" class="social-link">
+                <img src="images/ttlogo.png" alt="TikTok" />
+              </a>
+
+              <!-- 4. Viber -->
+              <a href="viber://chat?number=%2B959955977375" aria-label="Viber" class="social-link">
+                <img src="images/vblogo.png" alt="Viber" />
+              </a>
+
+              <!-- 5. Telegram -->
+              <a href="https://t.me/bnwdigitalservices" target="_blank" rel="noopener noreferrer" aria-label="Telegram" class="social-link">
+                <img src="images/tglogo.png" alt="Telegram" />
+              </a>
             </div>
-            <div class="meta-item">
-              <span>Phone</span>
-              <span><a href="tel:09955977375">09-955977375</a></span>
-            </div>
-          </div>
-
-          <!-- 5 Social & Contact Icons -->
-          <div class="social-row">
-            <!-- 1. Phone -->
-            <a href="tel:09955977375" aria-label="Phone" class="social-link">
-              <img src="images/phlogo.png" alt="Phone" />
-            </a>
-
-            <!-- 2. Facebook (href နေရာတွင် Facebook Page link အစားထိုးထည့်ပါ) -->
-            <a href="https://www.facebook.com/bnwdigitalservices" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="social-link">
-              <img src="images/fblogo.png" alt="Facebook" />
-            </a>
-
-            <!-- 3. TikTok (href နေရာတွင် TikTok profile link အစားထိုးထည့်ပါ) -->
-            <a href="https://www.tiktok.com/@bnwdigitalservices" target="_blank" rel="noopener noreferrer" aria-label="TikTok" class="social-link">
-              <img src="images/ttlogo.png" alt="TikTok" />
-            </a>
-
-            <!-- 4. Viber -->
-            <a href="viber://chat?number=%2B959955977375" aria-label="Viber" class="social-link">
-              <img src="images/vblogo.png" alt="Viber" />
-            </a>
-
-            <!-- 5. Telegram -->
-            <a href="https://t.me/bnwdigitalservices" target="_blank" rel="noopener noreferrer" aria-label="Telegram" class="social-link">
-              <img src="images/tglogo.png" alt="Telegram" />
-            </a>
           </div>
         </div>
       </div>
