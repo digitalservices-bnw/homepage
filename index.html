@@ -6,10 +6,10 @@
   <title>B&amp;W Digital Services</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="icon" type="image/jpg" sizes="512x512" href="images/favicon.jpg" />
+  <link rel="icon" type="image/jpeg" sizes="512x512" href="images/favicon.jpg" />
   <link rel="apple-touch-icon" href="images/favicon.jpg" />
   
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Myanmar:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
       --bg: #ffffff;
@@ -28,10 +28,10 @@
     }
 
     body {
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-family: 'Inter', 'Noto Sans Myanmar', -apple-system, BlinkMacSystemFont, sans-serif;
       background-color: var(--bg);
       color: var(--text);
-      line-height: 1.6;
+      line-height: 1.65;
       -webkit-font-smoothing: antialiased;
     }
 
@@ -60,30 +60,25 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      height: 68px;
+      height: 70px;
     }
 
     .brand {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 12px;
       font-weight: 700;
-      font-size: 1.05rem;
+      font-size: 1.08rem;
       letter-spacing: -0.02em;
     }
 
-    .brand-mark {
-      width: 30px;
-      height: 30px;
-      background: var(--accent);
-      color: var(--accent-text);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 0.78rem;
-      font-weight: 700;
-      border-radius: 6px;
-      letter-spacing: 0.02em;
+    .brand-logo {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+      border: 1px solid var(--border);
     }
 
     .nav-links {
@@ -99,20 +94,8 @@
 
     /* Hero */
     .hero {
-      padding: 96px 0 84px;
+      padding: 88px 0 76px;
       border-bottom: 1px solid var(--border);
-    }
-
-    .badge {
-      display: inline-block;
-      font-size: 0.75rem;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      padding: 6px 12px;
-      border: 1px solid var(--text);
-      border-radius: 999px;
-      margin-bottom: 24px;
     }
 
     .hero h1 {
@@ -125,10 +108,11 @@
     }
 
     .hero p {
-      font-size: 1.1rem;
+      font-size: 1.08rem;
       color: var(--muted);
       max-width: 600px;
       margin-bottom: 36px;
+      line-height: 1.75;
     }
 
     .btn-group {
@@ -171,12 +155,12 @@
 
     /* Sections */
     section {
-      padding: 80px 0;
+      padding: 76px 0;
       border-bottom: 1px solid var(--border);
     }
 
     .section-header {
-      margin-bottom: 48px;
+      margin-bottom: 44px;
     }
 
     .section-label {
@@ -230,6 +214,7 @@
     .card p {
       font-size: 0.92rem;
       color: var(--muted);
+      line-height: 1.7;
     }
 
     /* Featured Product Spotlight */
@@ -257,8 +242,9 @@
 
     .spotlight p {
       color: #d4d4d4;
-      font-size: 0.98rem;
+      font-size: 0.96rem;
       margin-bottom: 24px;
+      line-height: 1.7;
     }
 
     .feature-list {
@@ -303,9 +289,10 @@
     .meta-item {
       display: flex;
       justify-content: space-between;
-      padding-bottom: 10px;
+      align-items: center;
+      padding-bottom: 12px;
       border-bottom: 1px solid var(--border);
-      font-size: 0.92rem;
+      font-size: 0.95rem;
     }
 
     .meta-item span:first-child {
@@ -313,13 +300,47 @@
     }
 
     .meta-item span:last-child {
-      font-weight: 500;
+      font-weight: 600;
+    }
+
+    /* Social Icon Row (5 icons) */
+    .social-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      max-width: 400px;
+      width: 100%;
+      margin: 28px auto 0;
+    }
+
+    .social-link {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      overflow: hidden;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.18s ease, opacity 0.18s ease;
+    }
+
+    .social-link:hover {
+      transform: translateY(-2px);
+      opacity: 0.85;
+    }
+
+    .social-link img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
     }
 
     /* Footer */
     footer {
-      padding: 36px 0;
-      font-size: 0.85rem;
+      padding: 36px 0 48px;
+      font-size: 0.88rem;
       color: var(--muted);
     }
 
@@ -350,7 +371,7 @@
   <header>
     <div class="container nav">
       <a href="#" class="brand">
-        <span class="brand-mark">B&amp;W</span>
+        <img src="images/bnwlogo.png" alt="B&amp;W Digital Services Logo" class="brand-logo" />
         <span>B&amp;W Digital Services</span>
       </a>
       <nav class="nav-links">
@@ -389,10 +410,10 @@
             <div class="card-num">01</div>
             <h3>Mobile POS Solutions</h3>
             <p>
-Online shop နှင့် လက်လီ၊လက်ကားအရောင်းဆိုင်များအတွက် အရွေးချယ်သင့်ဆုံးသော mobile POS software <br/>
-- offline အသုံးပြုလို့ရ <br/>
-- မြန်ဆန်၊ တိကျ၊ လွယ်ကူ၊ သက်သာ <br/>
-- after sale services ရှိ
+              Online shop နှင့် လက်လီ၊လက်ကားအရောင်းဆိုင်များအတွက် အရွေးချယ်သင့်ဆုံးသော mobile POS software <br/>
+              - offline အသုံးပြုလို့ရ <br/>
+              - မြန်ဆန်၊ တိကျ၊ လွယ်ကူ၊ သက်သာ <br/>
+              - after sale services ရှိ
             </p>
           </div>
 
@@ -400,10 +421,10 @@ Online shop နှင့် လက်လီ၊လက်ကားအရောင�
             <div class="card-num">02</div>
             <h3>Graphic Designs</h3>
             <p>
-Logo နှင့် social media platform များအတွက် စိတ်တိုင်းကျ digital graphic designs များ <br/>
-- သင့်တင့်သော ဈေးနှုန်း <br/>
-- unique ဖြစ်သော design များ <br/>
-- limited designs' changes
+              Logo နှင့် social media platform များအတွက် စိတ်တိုင်းကျ digital graphic designs များ <br/>
+              - သင့်တင့်သော ဈေးနှုန်း <br/>
+              - unique ဖြစ်သော design များ <br/>
+              - limited designs' changes
             </p>
           </div>
 
@@ -411,10 +432,10 @@ Logo နှင့် social media platform များအတွက် စိတ
             <div class="card-num">03</div>
             <h3>Media Buying</h3>
             <p>
-Online digital marketing အတွက် media buying ခေါ် boosting, promoting ဝန်ဆောင်မှုများ <br/>
-- facebook, TikTok <br/>
-- strategic targeting <br/>
-- fair pricing
+              Online digital marketing အတွက် media buying ခေါ် boosting, promoting ဝန်ဆောင်မှုများ <br/>
+              - facebook, TikTok <br/>
+              - strategic targeting <br/>
+              - fair pricing
             </p>
           </div>
         </div>
@@ -432,7 +453,7 @@ Online digital marketing အတွက် media buying ခေါ် boosting, pro
               Online shop နှင့် လက်လီ၊လက်ကား အရောင်းဆိုင်များအတွက် အရွေးချယ်သင့်ဆုံးသော mobile POS software ကို ဈေးနှုန်းသက်သာစွာဖြင့် အသုံးပြုလို့ရနေပါပြီ။
               Free trial 14 ရက်ဖြင့် စိတ်ကြိုက်စမ်းသပ်အသုံးပြုနိုင်ပါသည်။
             </p>
-            <a href="#contact" class="btn" style="background:#ffffff; color:#000000;">Request Access</a>
+            <a href="#contact" class="btn" style="background:#ffffff; color:#000000;">Get free trial 14 days</a>
           </div>
 
           <ul class="feature-list">
@@ -467,11 +488,36 @@ Online digital marketing အတွက် media buying ခေါ် boosting, pro
             </div>
             <div class="meta-item">
               <span>Phone</span>
-              <span>09-955977375</span>
-              <!-- 
-              <span><a href="https://t.me/bnwdigitalservices" target="_blank" rel="noopener noreferrer">@bnwdigitalservices</a></span>
-              -->
+              <span><a href="tel:09955977375">09-955977375</a></span>
             </div>
+          </div>
+
+          <!-- 5 Social & Contact Icons -->
+          <div class="social-row">
+            <!-- 1. Phone -->
+            <a href="tel:09955977375" aria-label="Phone" class="social-link">
+              <img src="images/phlogo.png" alt="Phone" />
+            </a>
+
+            <!-- 2. Facebook (href နေရာတွင် Facebook Page link အစားထိုးထည့်ပါ) -->
+            <a href="https://www.facebook.com/bnwdigitalservices" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="social-link">
+              <img src="images/fblogo.png" alt="Facebook" />
+            </a>
+
+            <!-- 3. TikTok (href နေရာတွင် TikTok profile link အစားထိုးထည့်ပါ) -->
+            <a href="https://www.tiktok.com/bnwdigitalservices" target="_blank" rel="noopener noreferrer" aria-label="TikTok" class="social-link">
+              <img src="images/ttlogo.png" alt="TikTok" />
+            </a>
+
+            <!-- 4. Viber -->
+            <a href="viber://chat?number=%2B959955977375" aria-label="Viber" class="social-link">
+              <img src="images/vblogo.png" alt="Viber" />
+            </a>
+
+            <!-- 5. Telegram -->
+            <a href="https://t.me/bnwdigitalservices" target="_blank" rel="noopener noreferrer" aria-label="Telegram" class="social-link">
+              <img src="images/tglogo.png" alt="Telegram" />
+            </a>
           </div>
         </div>
       </div>
